@@ -1,0 +1,954 @@
+{
+  "estudiantes": [
+    {
+      "id": "202522001",
+      "nombre": "Ana",
+      "apellido": "García",
+      "carrera": "Ingeniería de Sistemas",
+      "fecha_nacimiento": "2002-03-15",
+      "facultad": "Ingeniería",
+      "materias": [
+        {
+          "id": "IS101",
+          "grupo": "A",
+          "nombre_materia": "Estructura de Datos",
+          "horario": {
+            "hora_inicio": "07:00",
+            "hora_fin": "09:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522002",
+      "nombre": "Carlos",
+      "apellido": "Rodríguez",
+      "carrera": "Medicina",
+      "fecha_nacimiento": "2001-08-22",
+      "facultad": "Ciencias de la Salud",
+      "materias": [
+        {
+          "id": "ME205",
+          "grupo": "B",
+          "nombre_materia": "Anatomía Humana",
+          "horario": {
+            "hora_inicio": "09:30",
+            "hora_fin": "11:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522003",
+      "nombre": "Sofía",
+      "apellido": "López",
+      "carrera": "Arquitectura",
+      "fecha_nacimiento": "2003-01-10",
+      "facultad": "Arquitectura y Diseño",
+      "materias": [
+        {
+          "id": "AR302",
+          "grupo": "C",
+          "nombre_materia": "Dibujo Técnico I",
+          "horario": {
+            "hora_inicio": "13:00",
+            "hora_fin": "15:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522004",
+      "nombre": "David",
+      "apellido": "Martínez",
+      "carrera": "Derecho",
+      "fecha_nacimiento": "2002-05-30",
+      "facultad": "Ciencias Jurídicas",
+      "materias": [
+        {
+          "id": "DE401",
+          "grupo": "D",
+          "nombre_materia": "Introducción al Derecho",
+          "horario": {
+            "hora_inicio": "16:00",
+            "hora_fin": "18:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522005",
+      "nombre": "Laura",
+      "apellido": "Fernández",
+      "carrera": "Psicología",
+      "fecha_nacimiento": "2001-11-05",
+      "facultad": "Ciencias Sociales",
+      "materias": [
+        {
+          "id": "PS504",
+          "grupo": "E",
+          "nombre_materia": "Psicología del Desarrollo",
+          "horario": {
+            "hora_inicio": "08:30",
+            "hora_fin": "10:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522006",
+      "nombre": "Diego",
+      "apellido": "Pérez",
+      "carrera": "Comunicación Social",
+      "fecha_nacimiento": "2003-09-19",
+      "facultad": "Comunicación y Lenguaje",
+      "materias": [
+        {
+          "id": "CS607",
+          "grupo": "F",
+          "nombre_materia": "Periodismo Digital",
+          "horario": {
+            "hora_inicio": "11:00",
+            "hora_fin": "13:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522007",
+      "nombre": "Valentina",
+      "apellido": "Herrera",
+      "carrera": "Diseño Gráfico",
+      "fecha_nacimiento": "2002-04-12",
+      "facultad": "Arquitectura y Diseño",
+      "materias": [
+        {
+          "id": "DG703",
+          "grupo": "G",
+          "nombre_materia": "Tipografía Avanzada",
+          "horario": {
+            "hora_inicio": "14:30",
+            "hora_fin": "16:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522008",
+      "nombre": "Ricardo",
+      "apellido": "Gutiérrez",
+      "carrera": "Contaduría Pública",
+      "fecha_nacimiento": "2001-12-25",
+      "facultad": "Ciencias Económicas",
+      "materias": [
+        {
+          "id": "CP802",
+          "grupo": "H",
+          "nombre_materia": "Contabilidad Financiera",
+          "horario": {
+            "hora_inicio": "07:30",
+            "hora_fin": "09:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522009",
+      "nombre": "Andrea",
+      "apellido": "Silva",
+      "carrera": "Administración de Empresas",
+      "fecha_nacimiento": "2003-07-08",
+      "facultad": "Ciencias Económicas",
+      "materias": [
+        {
+          "id": "AD901",
+          "grupo": "I",
+          "nombre_materia": "Principios de Administración",
+          "horario": {
+            "hora_inicio": "10:00",
+            "hora_fin": "12:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522010",
+      "nombre": "José",
+      "apellido": "Ramírez",
+      "carrera": "Ingeniería Civil",
+      "fecha_nacimiento": "2002-02-18",
+      "facultad": "Ingeniería",
+      "materias": [
+        {
+          "id": "IC110",
+          "grupo": "J",
+          "nombre_materia": "Cálculo Diferencial",
+          "horario": {
+            "hora_inicio": "15:00",
+            "hora_fin": "17:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522011",
+      "nombre": "Paula",
+      "apellido": "Castro",
+      "carrera": "Medicina",
+      "fecha_nacimiento": "2001-09-03",
+      "facultad": "Ciencias de la Salud",
+      "materias": [
+        {
+          "id": "ME206",
+          "grupo": "K",
+          "nombre_materia": "Fisiología",
+          "horario": {
+            "hora_inicio": "08:00",
+            "hora_fin": "10:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522012",
+      "nombre": "Felipe",
+      "apellido": "Torres",
+      "carrera": "Ingeniería de Sistemas",
+      "fecha_nacimiento": "2002-06-25",
+      "facultad": "Ingeniería",
+      "materias": [
+        {
+          "id": "IS102",
+          "grupo": "L",
+          "nombre_materia": "Programación Orientada a Objetos",
+          "horario": {
+            "hora_inicio": "10:00",
+            "hora_fin": "12:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522013",
+      "nombre": "Marcela",
+      "apellido": "Ortega",
+      "carrera": "Diseño Gráfico",
+      "fecha_nacimiento": "2003-04-18",
+      "facultad": "Arquitectura y Diseño",
+      "materias": [
+        {
+          "id": "DG704",
+          "grupo": "M",
+          "nombre_materia": "Software de Diseño",
+          "horario": {
+            "hora_inicio": "13:30",
+            "hora_fin": "15:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522014",
+      "nombre": "Daniel",
+      "apellido": "Jiménez",
+      "carrera": "Derecho",
+      "fecha_nacimiento": "2001-07-29",
+      "facultad": "Ciencias Jurídicas",
+      "materias": [
+        {
+          "id": "DE402",
+          "grupo": "N",
+          "nombre_materia": "Historia del Derecho",
+          "horario": {
+            "hora_inicio": "08:00",
+            "hora_fin": "10:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522015",
+      "nombre": "Camila",
+      "apellido": "Vargas",
+      "carrera": "Comunicación Social",
+      "fecha_nacimiento": "2002-10-09",
+      "facultad": "Comunicación y Lenguaje",
+      "materias": [
+        {
+          "id": "CS608",
+          "grupo": "O",
+          "nombre_materia": "Teorías de la Comunicación",
+          "horario": {
+            "hora_inicio": "11:00",
+            "hora_fin": "13:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522016",
+      "nombre": "Gabriel",
+      "apellido": "Rojas",
+      "carrera": "Arquitectura",
+      "fecha_nacimiento": "2003-02-14",
+      "facultad": "Arquitectura y Diseño",
+      "materias": [
+        {
+          "id": "AR303",
+          "grupo": "P",
+          "nombre_materia": "Maquetería",
+          "horario": {
+            "hora_inicio": "15:00",
+            "hora_fin": "17:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522017",
+      "nombre": "Isabella",
+      "apellido": "Sánchez",
+      "carrera": "Psicología",
+      "fecha_nacimiento": "2001-06-01",
+      "facultad": "Ciencias Sociales",
+      "materias": [
+        {
+          "id": "PS505",
+          "grupo": "Q",
+          "nombre_materia": "Neuropsicología",
+          "horario": {
+            "hora_inicio": "09:00",
+            "hora_fin": "11:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522018",
+      "nombre": "Mario",
+      "apellido": "Castillo",
+      "carrera": "Contaduría Pública",
+      "fecha_nacimiento": "2002-09-28",
+      "facultad": "Ciencias Económicas",
+      "materias": [
+        {
+          "id": "CP803",
+          "grupo": "R",
+          "nombre_materia": "Auditoría",
+          "horario": {
+            "hora_inicio": "13:00",
+            "hora_fin": "15:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522019",
+      "nombre": "Natalia",
+      "apellido": "Reyes",
+      "carrera": "Ingeniería Civil",
+      "fecha_nacimiento": "2003-03-20",
+      "facultad": "Ingeniería",
+      "materias": [
+        {
+          "id": "IC111",
+          "grupo": "S",
+          "nombre_materia": "Física de Materiales",
+          "horario": {
+            "hora_inicio": "10:30",
+            "hora_fin": "12:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522020",
+      "nombre": "Andrés",
+      "apellido": "Morales",
+      "carrera": "Administración de Empresas",
+      "fecha_nacimiento": "2001-05-11",
+      "facultad": "Ciencias Económicas",
+      "materias": [
+        {
+          "id": "AD902",
+          "grupo": "T",
+          "nombre_materia": "Gerencia Estratégica",
+          "horario": {
+            "hora_inicio": "14:00",
+            "hora_fin": "16:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522021",
+      "nombre": "Elena",
+      "apellido": "Díaz",
+      "carrera": "Medicina",
+      "fecha_nacimiento": "2002-07-07",
+      "facultad": "Ciencias de la Salud",
+      "materias": [
+        {
+          "id": "ME207",
+          "grupo": "U",
+          "nombre_materia": "Farmacología",
+          "horario": {
+            "hora_inicio": "11:00",
+            "hora_fin": "13:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522022",
+      "nombre": "Hugo",
+      "apellido": "Núñez",
+      "carrera": "Ingeniería de Sistemas",
+      "fecha_nacimiento": "2003-01-29",
+      "facultad": "Ingeniería",
+      "materias": [
+        {
+          "id": "IS103",
+          "grupo": "V",
+          "nombre_materia": "Redes y Telecomunicaciones",
+          "horario": {
+            "hora_inicio": "09:00",
+            "hora_fin": "11:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522023",
+      "nombre": "Silvia",
+      "apellido": "Guerrero",
+      "carrera": "Psicología",
+      "fecha_nacimiento": "2001-12-19",
+      "facultad": "Ciencias Sociales",
+      "materias": [
+        {
+          "id": "PS506",
+          "grupo": "W",
+          "nombre_materia": "Psicopatología",
+          "horario": {
+            "hora_inicio": "14:00",
+            "hora_fin": "16:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522024",
+      "nombre": "Pablo",
+      "apellido": "Torres",
+      "carrera": "Derecho",
+      "fecha_nacimiento": "2002-04-05",
+      "facultad": "Ciencias Jurídicas",
+      "materias": [
+        {
+          "id": "DE403",
+          "grupo": "X",
+          "nombre_materia": "Derecho Penal",
+          "horario": {
+            "hora_inicio": "10:30",
+            "hora_fin": "12:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522025",
+      "nombre": "Victoria",
+      "apellido": "Rojas",
+      "carrera": "Comunicación Social",
+      "fecha_nacimiento": "2003-06-28",
+      "facultad": "Comunicación y Lenguaje",
+      "materias": [
+        {
+          "id": "CS609",
+          "grupo": "Y",
+          "nombre_materia": "Guionismo",
+          "horario": {
+            "hora_inicio": "08:00",
+            "hora_fin": "10:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522026",
+      "nombre": "Javier",
+      "apellido": "Mendoza",
+      "carrera": "Arquitectura",
+      "fecha_nacimiento": "2002-08-11",
+      "facultad": "Arquitectura y Diseño",
+      "materias": [
+        {
+          "id": "AR304",
+          "grupo": "Z",
+          "nombre_materia": "Historia de la Arquitectura",
+          "horario": {
+            "hora_inicio": "13:00",
+            "hora_fin": "15:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522027",
+      "nombre": "Diana",
+      "apellido": "Soto",
+      "carrera": "Ingeniería de Sistemas",
+      "fecha_nacimiento": "2001-09-17",
+      "facultad": "Ingeniería",
+      "materias": [
+        {
+          "id": "IS104",
+          "grupo": "AA",
+          "nombre_materia": "Bases de Datos I",
+          "horario": {
+            "hora_inicio": "15:00",
+            "hora_fin": "17:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522028",
+      "nombre": "Kevin",
+      "apellido": "Lozano",
+      "carrera": "Medicina",
+      "fecha_nacimiento": "2003-02-08",
+      "facultad": "Ciencias de la Salud",
+      "materias": [
+        {
+          "id": "ME208",
+          "grupo": "BB",
+          "nombre_materia": "Genética",
+          "horario": {
+            "hora_inicio": "10:30",
+            "hora_fin": "12:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522029",
+      "nombre": "Gisela",
+      "apellido": "Ortiz",
+      "carrera": "Administración de Empresas",
+      "fecha_nacimiento": "2002-05-23",
+      "facultad": "Ciencias Económicas",
+      "materias": [
+        {
+          "id": "AD903",
+          "grupo": "CC",
+          "nombre_materia": "Marketing Estratégico",
+          "horario": {
+            "hora_inicio": "08:00",
+            "hora_fin": "10:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522030",
+      "nombre": "Miguel",
+      "apellido": "Cruz",
+      "carrera": "Contaduría Pública",
+      "fecha_nacimiento": "2003-10-14",
+      "facultad": "Ciencias Económicas",
+      "materias": [
+        {
+          "id": "CP804",
+          "grupo": "DD",
+          "nombre_materia": "Costos",
+          "horario": {
+            "hora_inicio": "11:00",
+            "hora_fin": "13:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522031",
+      "nombre": "Erika",
+      "apellido": "Salazar",
+      "carrera": "Ingeniería Civil",
+      "fecha_nacimiento": "2001-04-26",
+      "facultad": "Ingeniería",
+      "materias": [
+        {
+          "id": "IC112",
+          "grupo": "EE",
+          "nombre_materia": "Mecánica de Suelos",
+          "horario": {
+            "hora_inicio": "14:00",
+            "hora_fin": "16:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522032",
+      "nombre": "Juan",
+      "apellido": "Gómez",
+      "carrera": "Derecho",
+      "fecha_nacimiento": "2002-09-02",
+      "facultad": "Ciencias Jurídicas",
+      "materias": [
+        {
+          "id": "DE404",
+          "grupo": "FF",
+          "nombre_materia": "Derecho Constitucional",
+          "horario": {
+            "hora_inicio": "09:00",
+            "hora_fin": "11:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522033",
+      "nombre": "Paola",
+      "apellido": "Páez",
+      "carrera": "Diseño Gráfico",
+      "fecha_nacimiento": "2003-07-15",
+      "facultad": "Arquitectura y Diseño",
+      "materias": [
+        {
+          "id": "DG705",
+          "grupo": "GG",
+          "nombre_materia": "Ilustración Digital",
+          "horario": {
+            "hora_inicio": "13:00",
+            "hora_fin": "15:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522034",
+      "nombre": "Sebastián",
+      "apellido": "León",
+      "carrera": "Psicología",
+      "fecha_nacimiento": "2001-08-20",
+      "facultad": "Ciencias Sociales",
+      "materias": [
+        {
+          "id": "PS507",
+          "grupo": "HH",
+          "nombre_materia": "Psicología Clínica",
+          "horario": {
+            "hora_inicio": "10:00",
+            "hora_fin": "12:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522035",
+      "nombre": "Liliana",
+      "apellido": "Rico",
+      "carrera": "Comunicación Social",
+      "fecha_nacimiento": "2002-03-27",
+      "facultad": "Comunicación y Lenguaje",
+      "materias": [
+        {
+          "id": "CS610",
+          "grupo": "II",
+          "nombre_materia": "Ética en la Comunicación",
+          "horario": {
+            "hora_inicio": "16:00",
+            "hora_fin": "18:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522036",
+      "nombre": "Mateo",
+      "apellido": "Duque",
+      "carrera": "Arquitectura",
+      "fecha_nacimiento": "2003-05-18",
+      "facultad": "Arquitectura y Diseño",
+      "materias": [
+        {
+          "id": "AR305",
+          "grupo": "JJ",
+          "nombre_materia": "Sistemas Constructivos",
+          "horario": {
+            "hora_inicio": "07:30",
+            "hora_fin": "09:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522037",
+      "nombre": "Valentina",
+      "apellido": "Pardo",
+      "carrera": "Ingeniería de Sistemas",
+      "fecha_nacimiento": "2001-11-21",
+      "facultad": "Ingeniería",
+      "materias": [
+        {
+          "id": "IS105",
+          "grupo": "KK",
+          "nombre_materia": "Inteligencia Artificial",
+          "horario": {
+            "hora_inicio": "11:00",
+            "hora_fin": "13:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522038",
+      "nombre": "Santiago",
+      "apellido": "Vargas",
+      "carrera": "Medicina",
+      "fecha_nacimiento": "2002-02-09",
+      "facultad": "Ciencias de la Salud",
+      "materias": [
+        {
+          "id": "ME209",
+          "grupo": "LL",
+          "nombre_materia": "Patología",
+          "horario": {
+            "hora_inicio": "15:00",
+            "hora_fin": "17:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522039",
+      "nombre": "Carolina",
+      "apellido": "Giraldo",
+      "carrera": "Administración de Empresas",
+      "fecha_nacimiento": "2003-09-05",
+      "facultad": "Ciencias Económicas",
+      "materias": [
+        {
+          "id": "AD904",
+          "grupo": "MM",
+          "nombre_materia": "Finanzas Corporativas",
+          "horario": {
+            "hora_inicio": "09:00",
+            "hora_fin": "11:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522040",
+      "nombre": "Federico",
+      "apellido": "Quintero",
+      "carrera": "Contaduría Pública",
+      "fecha_nacimiento": "2001-06-13",
+      "facultad": "Ciencias Económicas",
+      "materias": [
+        {
+          "id": "CP805",
+          "grupo": "NN",
+          "nombre_materia": "Tributaria",
+          "horario": {
+            "hora_inicio": "14:00",
+            "hora_fin": "16:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522041",
+      "nombre": "Adriana",
+      "apellido": "Uribe",
+      "carrera": "Ingeniería Civil",
+      "fecha_nacimiento": "2002-08-03",
+      "facultad": "Ingeniería",
+      "materias": [
+        {
+          "id": "IC113",
+          "grupo": "OO",
+          "nombre_materia": "Hidráulica",
+          "horario": {
+            "hora_inicio": "08:00",
+            "hora_fin": "10:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522042",
+      "nombre": "Esteban",
+      "apellido": "Orozco",
+      "carrera": "Derecho",
+      "fecha_nacimiento": "2003-01-28",
+      "facultad": "Ciencias Jurídicas",
+      "materias": [
+        {
+          "id": "DE405",
+          "grupo": "PP",
+          "nombre_materia": "Derecho Laboral",
+          "horario": {
+            "hora_inicio": "10:30",
+            "hora_fin": "12:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522043",
+      "nombre": "Lucía",
+      "apellido": "Acosta",
+      "carrera": "Psicología",
+      "fecha_nacimiento": "2002-04-16",
+      "facultad": "Ciencias Sociales",
+      "materias": [
+        {
+          "id": "PS508",
+          "grupo": "QQ",
+          "nombre_materia": "Terapia Cognitivo-Conductual",
+          "horario": {
+            "hora_inicio": "13:00",
+            "hora_fin": "15:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522044",
+      "nombre": "Francisco",
+      "apellido": "Navas",
+      "carrera": "Comunicación Social",
+      "fecha_nacimiento": "2001-07-09",
+      "facultad": "Comunicación y Lenguaje",
+      "materias": [
+        {
+          "id": "CS611",
+          "grupo": "RR",
+          "nombre_materia": "Producción Audiovisual",
+          "horario": {
+            "hora_inicio": "09:00",
+            "hora_fin": "11:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522045",
+      "nombre": "Daniela",
+      "apellido": "Gutiérrez",
+      "carrera": "Diseño Gráfico",
+      "fecha_nacimiento": "2003-11-29",
+      "facultad": "Arquitectura y Diseño",
+      "materias": [
+        {
+          "id": "DG706",
+          "grupo": "SS",
+          "nombre_materia": "Animación 2D",
+          "horario": {
+            "hora_inicio": "15:00",
+            "hora_fin": "17:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522046",
+      "nombre": "Carlos",
+      "apellido": "Méndez",
+      "carrera": "Arquitectura",
+      "fecha_nacimiento": "2002-01-14",
+      "facultad": "Arquitectura y Diseño",
+      "materias": [
+        {
+          "id": "AR306",
+          "grupo": "TT",
+          "nombre_materia": "Modelado 3D",
+          "horario": {
+            "hora_inicio": "10:00",
+            "hora_fin": "12:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522047",
+      "nombre": "Marina",
+      "apellido": "Sánchez",
+      "carrera": "Ingeniería de Sistemas",
+      "fecha_nacimiento": "2003-03-08",
+      "facultad": "Ingeniería",
+      "materias": [
+        {
+          "id": "IS106",
+          "grupo": "UU",
+          "nombre_materia": "Seguridad Informática",
+          "horario": {
+            "hora_inicio": "14:00",
+            "hora_fin": "16:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522048",
+      "nombre": "Julián",
+      "apellido": "Soto",
+      "carrera": "Medicina",
+      "fecha_nacimiento": "2001-05-25",
+      "facultad": "Ciencias de la Salud",
+      "materias": [
+        {
+          "id": "ME210",
+          "grupo": "VV",
+          "nombre_materia": "Microbiología",
+          "horario": {
+            "hora_inicio": "08:30",
+            "hora_fin": "10:30"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522049",
+      "nombre": "Gloria",
+      "apellido": "Pérez",
+      "carrera": "Contaduría Pública",
+      "fecha_nacimiento": "2002-12-10",
+      "facultad": "Ciencias Económicas",
+      "materias": [
+        {
+          "id": "CP806",
+          "grupo": "WW",
+          "nombre_materia": "Análisis Financiero",
+          "horario": {
+            "hora_inicio": "11:00",
+            "hora_fin": "13:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "202522050",
+      "nombre": "Eduardo",
+      "apellido": "Torres",
+      "carrera": "Administración de Empresas",
+      "fecha_nacimiento": "2003-02-19",
+      "facultad": "Ciencias Económicas",
+      "materias": [
+        {
+          "id": "AD905",
+          "grupo": "XX",
+          "nombre_materia": "Recursos Humanos",
+          "horario": {
+            "hora_inicio": "15:00",
+            "hora_fin": "17:00"
+          }
+        }
+      ]
+    }
+  ]
+}
